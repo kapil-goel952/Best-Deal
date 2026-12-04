@@ -1,11 +1,13 @@
 
 /* =====================================================
-   BEST DEAL - RESPONSIVE STYLESHEET
-   Shared across all website pages
+   BEST DEAL — GLOBAL RESPONSIVE STYLES
+   Applies to all website pages
 ===================================================== */
 
 
-/* ================= GLOBAL RESPONSIVENESS ================= */
+/* =====================================================
+   GLOBAL RESPONSIVENESS
+===================================================== */
 
 html {
     scroll-behavior: smooth;
@@ -28,7 +30,9 @@ textarea {
 }
 
 
-/* ================= ACCESSIBILITY ================= */
+/* =====================================================
+   ACCESSIBILITY — KEYBOARD FOCUS
+===================================================== */
 
 a:focus-visible,
 button:focus-visible,
@@ -40,7 +44,9 @@ textarea:focus-visible {
 }
 
 
-/* ================= MOBILE NAVIGATION ================= */
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
 
 /* Hamburger Button */
 
@@ -48,93 +54,83 @@ textarea:focus-visible {
     display: none;
     align-items: center;
     justify-content: center;
-
     width: 44px;
     height: 42px;
-
-    border: 1px solid #555;
+    padding: 0;
+    border: 1px solid #555555;
     border-radius: 6px;
-
     background: #1a1a1a;
-    color: white;
-
+    color: #ffffff;
     font-size: 25px;
     cursor: pointer;
-
     transition: background 0.3s ease;
 }
 
 .nav-toggle:hover {
-    background: #333;
+    background: #333333;
 }
 
 
-/* Current Page Indicator */
+/* Active Navigation Link */
 
-.nav-links a[aria-current="page"] {
+.nav-links a[aria-current="page"],
+.nav-links a.active {
     color: #ff3333;
 }
 
 
-/* ================= INVENTORY COMPONENTS ================= */
+/* =====================================================
+   INVENTORY COMPONENTS
+===================================================== */
 
 .no-results {
     grid-column: 1 / -1;
-
     padding: 35px 20px;
-
+    border: 1px dashed #555555;
+    border-radius: 8px;
+    background: #1a1a1a;
     color: #cccccc;
     text-align: center;
-
-    background: #1a1a1a;
-    border-radius: 8px;
 }
 
 .results-count {
-    padding: 0 20px;
-    margin-bottom: 10px;
-
     color: #bbbbbb;
-    text-align: center;
 }
 
 
-/* ================= BACK TO TOP BUTTON ================= */
+/* =====================================================
+   BACK TO TOP BUTTON
+===================================================== */
 
 .back-to-top {
     position: fixed;
-
     right: 22px;
     bottom: 22px;
-
     z-index: 900;
-
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 45px;
     height: 45px;
-
+    padding: 0;
     border: none;
     border-radius: 50%;
-
     background: #e60000;
-    color: white;
-
+    color: #ffffff;
     font-size: 23px;
-
     cursor: pointer;
-
     opacity: 0;
     visibility: hidden;
-
     transform: translateY(10px);
-
     transition:
         opacity 0.3s ease,
         visibility 0.3s ease,
-        transform 0.3s ease;
+        transform 0.3s ease,
+        background 0.3s ease;
 }
 
 .back-to-top:hover {
-    background: darkred;
+    background: #b00000;
     transform: translateY(-3px);
 }
 
@@ -151,10 +147,12 @@ textarea:focus-visible {
 
 @media (max-width: 992px) {
 
-    .navbar,
+    /* Navbar */
+
+    nav.navbar,
     body > nav {
-        padding-left: 30px;
-        padding-right: 30px;
+        padding-left: 25px;
+        padding-right: 25px;
     }
 
     .nav-links {
@@ -165,29 +163,42 @@ textarea:focus-visible {
         font-size: 14px;
     }
 
+
+    /* Homepage */
+
     .hero {
         padding-left: 35px;
         padding-right: 35px;
     }
 
     .showcase,
-    .featured-car,
-    .why-choose,
-    .brands-section,
-    .categories-section {
-        padding: 55px 35px;
+    .featured-car {
+        padding-left: 35px;
+        padding-right: 35px;
     }
+
+
+    /* Inventory */
 
     .cars-grid {
-        padding: 35px;
+        padding-left: 35px;
+        padding-right: 35px;
     }
+
+
+    /* Contact */
 
     .contact-container {
-        padding: 35px;
+        padding-left: 35px;
+        padding-right: 35px;
     }
 
+
+    /* Services */
+
     .services-container {
-        padding: 35px;
+        padding-left: 35px;
+        padding-right: 35px;
     }
 
 }
@@ -199,25 +210,22 @@ textarea:focus-visible {
 
 @media (max-width: 768px) {
 
-    /* ---------- NAVBAR ---------- */
+
+    /* -------------------------------------------------
+       NAVBAR
+    ------------------------------------------------- */
 
     nav.navbar,
     body > nav {
-
         position: sticky;
         top: 0;
-
         z-index: 1000;
-
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-
-        justify-content: space-between;
         align-items: center;
-
+        justify-content: space-between;
         gap: 12px;
-
         padding: 12px 18px;
     }
 
@@ -225,6 +233,8 @@ textarea:focus-visible {
     /* Logo */
 
     .logo {
+        display: flex;
+        align-items: center;
         gap: 8px;
     }
 
@@ -246,65 +256,48 @@ textarea:focus-visible {
     /* Navigation Menu */
 
     .nav-links {
-
         display: none;
-
         order: 3;
-
         flex: 0 0 100%;
         width: 100%;
-
         flex-direction: column;
         align-items: stretch;
-
         gap: 0;
-
         margin: 0;
         padding: 8px 0;
-
-        background: #111111;
-
         border-top: 1px solid #292929;
+        background: #111111;
     }
 
 
-    /* Show Menu When JavaScript Adds Class */
+    /* JavaScript Opens the Menu */
 
     .nav-links.is-open {
         display: flex;
     }
 
 
-    /* Menu Links */
+    /* Navigation Links */
 
     .nav-links a {
-
         display: block;
-
         width: 100%;
-
-        padding: 13px 10px;
-
         margin: 0;
-
+        padding: 13px 10px;
         text-align: center;
-
         font-size: 15px;
     }
-
 
     .nav-links a::after {
         bottom: 5px;
     }
 
 
-    /* Homepage Navbar Button */
+    /* Homepage Navigation Button */
 
     .nav-btn {
         order: 4;
-
         width: 100%;
-
         text-align: center;
     }
 
@@ -313,14 +306,15 @@ textarea:focus-visible {
     }
 
 
-    /* ---------- PAGE HEADERS ---------- */
+    /* -------------------------------------------------
+       PAGE HEADERS
+    ------------------------------------------------- */
 
-    .page-header {
-
-        min-height: 300px;
+    .page-header,
+    .inventory-header {
+        min-height: 280px;
         height: auto;
-
-        padding: 65px 20px;
+        padding: 60px 20px;
     }
 
     .header-content h1 {
@@ -328,19 +322,17 @@ textarea:focus-visible {
     }
 
 
-    /* ---------- HERO ---------- */
+    /* -------------------------------------------------
+       HOMEPAGE HERO
+    ------------------------------------------------- */
 
     .hero {
-
         min-height: 65vh;
         height: auto;
-
         padding: 60px 20px;
-
         justify-content: center;
-        text-align: center;
-
         background-position: center;
+        text-align: center;
     }
 
     .hero-content {
@@ -352,13 +344,15 @@ textarea:focus-visible {
     }
 
     .hero-content p {
-        font-size: 16px;
         margin-left: auto;
         margin-right: auto;
+        font-size: 16px;
     }
 
 
-    /* ---------- GENERAL SECTIONS ---------- */
+    /* -------------------------------------------------
+       GENERAL SECTIONS
+    ------------------------------------------------- */
 
     .showcase,
     .featured-car,
@@ -368,45 +362,39 @@ textarea:focus-visible {
     .about-container,
     .why-us,
     .services-container {
-
         padding: 42px 20px;
     }
 
 
-    /* ---------- GRIDS ---------- */
+    /* -------------------------------------------------
+       CARD GRIDS
+    ------------------------------------------------- */
 
     .cars,
     .features-container,
     .brand-cards,
     .category-cards,
     .features {
-
         grid-template-columns: repeat(
             auto-fit,
             minmax(230px, 1fr)
         );
-
         gap: 22px;
     }
 
 
-    /* ---------- FEATURED CAR ---------- */
+    /* -------------------------------------------------
+       FEATURED CAR
+    ------------------------------------------------- */
 
     .featured-container {
-
         flex-direction: column;
-
         align-items: center;
-
         gap: 35px;
-
         text-align: center;
     }
 
-    .featured-image {
-        width: 100%;
-    }
-
+    .featured-image,
     .featured-content {
         width: 100%;
     }
@@ -416,10 +404,8 @@ textarea:focus-visible {
     }
 
     .car-specs {
-
         justify-content: center;
         flex-wrap: wrap;
-
         gap: 25px;
     }
 
@@ -429,12 +415,13 @@ textarea:focus-visible {
     }
 
 
-    /* ---------- INVENTORY ---------- */
+    /* -------------------------------------------------
+       INVENTORY
+    ------------------------------------------------- */
 
     .filter-section {
         flex-direction: column;
         align-items: stretch;
-
         padding: 20px;
     }
 
@@ -450,23 +437,14 @@ textarea:focus-visible {
             auto-fit,
             minmax(230px, 1fr)
         );
-
         padding: 25px 20px;
-
         gap: 22px;
     }
 
 
-    /* ---------- CONTACT ---------- */
-
-    .contact-container {
-
-        flex-direction: column;
-
-        padding: 30px 20px;
-
-        gap: 24px;
-    }
+    /* -------------------------------------------------
+       CONTACT
+    ------------------------------------------------- */
 
     .contact-form,
     .contact-info {
@@ -474,7 +452,9 @@ textarea:focus-visible {
     }
 
 
-    /* ---------- FOOTER ---------- */
+    /* -------------------------------------------------
+       FOOTER
+    ------------------------------------------------- */
 
     footer {
         padding: 35px 20px;
@@ -494,10 +474,11 @@ textarea:focus-visible {
 
 
 /* =====================================================
-   SMALL MOBILE RESPONSIVENESS
+   SMALL MOBILE DEVICES
 ===================================================== */
 
 @media (max-width: 480px) {
+
 
     /* Logo */
 
@@ -511,7 +492,7 @@ textarea:focus-visible {
     }
 
 
-    /* Hero */
+    /* Homepage Hero */
 
     .hero {
         min-height: 60vh;
@@ -527,7 +508,7 @@ textarea:focus-visible {
     }
 
 
-    /* Headings */
+    /* Section Headings */
 
     .showcase h2,
     .section-title {
@@ -539,7 +520,7 @@ textarea:focus-visible {
     }
 
 
-    /* Cards */
+    /* Homepage Cards */
 
     .car {
         padding: 16px;
@@ -550,7 +531,7 @@ textarea:focus-visible {
     }
 
 
-    /* Specifications */
+    /* Car Specifications */
 
     .spec h3 {
         font-size: 20px;
@@ -588,7 +569,8 @@ textarea:focus-visible {
         min-height: 100vh;
     }
 
-    .page-header {
+    .page-header,
+    .inventory-header {
         min-height: 250px;
     }
 
@@ -608,11 +590,8 @@ textarea:focus-visible {
     *,
     *::before,
     *::after {
-
         animation-duration: 0.01ms !important;
-
         animation-iteration-count: 1 !important;
-
         transition-duration: 0.01ms !important;
     }
 
