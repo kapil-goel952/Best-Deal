@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Contact form: front-end validation and clear feedback only.
-    const contactForm = document.querySelector("#contact-form");
+    const contactForm = document.querySelector("#contact-form-fields");
     if (contactForm) {
         contactForm.addEventListener("submit", event => {
             event.preventDefault();
