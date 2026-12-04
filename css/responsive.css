@@ -1,0 +1,109 @@
+/* Shared responsive improvements */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+img { max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #ff3b3b;
+    outline-offset: 3px;
+}
+.nav-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 40px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background: #1a1a1a;
+    color: #fff;
+    cursor: pointer;
+    font-size: 24px;
+}
+.nav-links a[aria-current="page"] { color: #ff3434; }
+.no-results {
+    grid-column: 1 / -1;
+    padding: 35px 20px;
+    color: #ccc;
+    text-align: center;
+    background: #1a1a1a;
+    border-radius: 8px;
+}
+.results-count {
+    padding: 0 20px;
+    color: #bbb;
+    text-align: center;
+}
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #e21b1b;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: .2s ease;
+}
+.back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+
+@media (max-width: 768px) {
+    nav.navbar, body > nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 18px;
+    }
+    .logo { gap: 8px; }
+    .logo img { width: 42px; height: 42px; object-fit: contain; }
+    .nav-toggle { display: inline-flex; margin-left: auto; }
+    .nav-links {
+        display: none;
+        order: 3;
+        flex: 0 0 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin: 0;
+        padding: 8px 0;
+        background: #111;
+    }
+    .nav-links.is-open { display: flex; }
+    .nav-links a {
+        display: block;
+        margin: 0;
+        padding: 12px 8px;
+        text-align: center;
+    }
+    .nav-btn { order: 4; width: 100%; text-align: center; }
+    .nav-btn .btn { display: inline-block; }
+    .page-header { min-height: 300px; height: auto; padding: 65px 20px; }
+    .hero { min-height: 65vh; height: auto; padding: 60px 20px; }
+    .hero-content h1 { font-size: clamp(2rem, 8vw, 3rem); }
+    .showcase, .featured-car, .why-choose, .brands-section,
+    .categories-section, .about-container, .why-us, .services-container {
+        padding: 42px 20px;
+    }
+    .contact-container { padding: 30px 20px; gap: 24px; }
+    .cars-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); padding: 25px 20px; }
+    footer { padding: 35px 20px; }
+    .footer-section { width: 100%; min-width: 100%; }
+    .car-specs { flex-wrap: wrap; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
