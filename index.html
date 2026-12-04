@@ -1,161 +1,320 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore luxury and sports cars at Best Deal. Find your dream car and book a test drive today.">
+
+    <meta name="theme-color" content="#111111">
+
     <title>Best Deal - Luxury Car Dealership</title>
+
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive Stylesheet -->
     <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- JavaScript -->
     <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- ================= NAVBAR ================= -->
-    <nav class="navbar">
+
+    <nav class="navbar" aria-label="Main navigation">
+
         <div class="logo">
-            <a href="index.html">
+            <a href="index.html" aria-label="Best Deal Home">
                 <img src="images/logo.png" alt="Best Deal Logo">
             </a>
+
             <span>Best Deal</span>
         </div>
 
         <ul class="nav-links">
-            <li><a href="index.html" class="active">Home</a></li>
+            <li>
+                <a href="index.html" class="active" aria-current="page">
+                    Home
+                </a>
+            </li>
+
             <li><a href="cars.html">Cars</a></li>
+
             <li><a href="inventory.html">Inventory</a></li>
+
             <li><a href="About_us.html">About Us</a></li>
+
             <li><a href="services.html">Services</a></li>
+
             <li><a href="contact.html">Contact</a></li>
         </ul>
 
         <div class="nav-btn">
-            <a href="contact.html#contact-form" class="btn">Book Test Drive</a>
+            <a href="contact.html#contact-form" class="btn">
+                Book Test Drive
+            </a>
         </div>
+
     </nav>
 
-    <!-- ================= HERO SECTION ================= -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Find Your Dream Car</h1>
-            <p>Experience luxury, speed and performance like never before.</p>
-            <a href="inventory.html" class="hero-btn">Explore Cars</a>
-        </div>
-    </section>
 
-    <!-- ================= FEATURED CARS ================= -->
-    <section class="showcase">
-        <h2>Featured Cars</h2>
+    <main>
 
-        <div class="cars">
+        <!-- ================= HERO SECTION ================= -->
 
-            <div class="car">
-                <img src="images/car1.png" alt="BMW M4">
-                <h3>BMW M4</h3>
-                <p>Price: $75,000</p>
-                <a class="btn" href="inventory.html">View Details</a>
-            </div>
+        <section class="hero">
 
-            <div class="car">
-                <img src="images/car2.png" alt="Audi R8">
-                <h3>Audi R8</h3>
-                <p>Price: $120,000</p>
-                <button>View Details</button>
-            </div>
+            <div class="hero-content">
 
-            <div class="car">
-                <img src="images/car3.png" alt="Mercedes AMG">
-                <h3>Mercedes AMG</h3>
-                <p>Price: $95,000</p>
-                <button>View Details</button>
-            </div>
-
-        </div>
-
-    </section>
-    <!-- ================= CAR OF THE MONTH ================= -->
-    <section class="featured-car">
-
-        <div class="featured-container">
-
-            <!-- Left Side Image -->
-            <div class="featured-image">
-                <img src="images/car1.png" alt="BMW M4 Competition">
-            </div>
-
-            <!-- Right Side Content -->
-            <div class="featured-content">
-                <h2>Car of the Month</h2>
-                <h1>BMW M4 Competition</h1>
+                <h1>Find Your Dream Car</h1>
 
                 <p>
-                    Experience unmatched power and precision with the BMW M4 Competition.
-                    Built for speed, luxury and ultimate driving pleasure.
+                    Experience luxury, speed and performance
+                    like never before.
                 </p>
 
-                <!-- Specs -->
-                <div class="car-specs">
-                    <div class="spec">
-                        <h3>503 HP</h3>
-                        <span>Power</span>
-                    </div>
+                <a href="inventory.html" class="hero-btn">
+                    Explore Cars
+                </a>
 
-                    <div class="spec">
-                        <h3>3.8s</h3>
-                        <span>0-100 km/h</span>
-                    </div>
+            </div>
 
-                    <div class="spec">
-                        <h3>290 km/h</h3>
-                        <span>Top Speed</span>
-                    </div>
+        </section>
+
+
+        <!-- ================= FEATURED CARS ================= -->
+
+        <section class="showcase" id="featured-cars">
+
+            <h2>Featured Cars</h2>
+
+            <div class="cars">
+
+                <!-- BMW -->
+
+                <article class="car">
+
+                    <img src="images/car1.png" alt="BMW M4">
+
+                    <h3>BMW M4</h3>
+
+                    <p>Price: $75,000</p>
+
+                    <a class="btn" href="inventory.html">
+                        View Details
+                    </a>
+
+                </article>
+
+
+                <!-- Audi -->
+
+                <article class="car">
+
+                    <img src="images/car2.png" alt="Audi R8">
+
+                    <h3>Audi R8</h3>
+
+                    <p>Price: $120,000</p>
+
+                    <a class="btn" href="inventory.html">
+                        View Details
+                    </a>
+
+                </article>
+
+
+                <!-- Mercedes -->
+
+                <article class="car">
+
+                    <img src="images/car3.png" alt="Mercedes AMG">
+
+                    <h3>Mercedes AMG</h3>
+
+                    <p>Price: $95,000</p>
+
+                    <a class="btn" href="inventory.html">
+                        View Details
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CAR OF THE MONTH ================= -->
+
+        <section class="featured-car">
+
+            <div class="featured-container">
+
+                <!-- Car Image -->
+
+                <div class="featured-image">
+
+                    <img
+                        src="images/car1.png"
+                        alt="BMW M4 Competition"
+                        loading="lazy"
+                    >
+
                 </div>
 
-                <!-- Buttons -->
-                <div class="featured-buttons">
-                    <a href="inventory.html" class="hero-btn">View Details</a>
-                    <a href="contact.html#contact-form" class="btn">Book Test Drive</a>
+
+                <!-- Car Information -->
+
+                <div class="featured-content">
+
+                    <h2>Car of the Month</h2>
+
+                    <h1>BMW M4 Competition</h1>
+
+                    <p>
+                        Experience unmatched power and precision
+                        with the BMW M4 Competition.
+
+                        Built for speed, luxury and ultimate
+                        driving pleasure.
+                    </p>
+
+
+                    <!-- Car Specifications -->
+
+                    <div class="car-specs">
+
+                        <div class="spec">
+                            <h3>503 HP</h3>
+                            <span>Power</span>
+                        </div>
+
+                        <div class="spec">
+                            <h3>3.8s</h3>
+                            <span>0-100 km/h</span>
+                        </div>
+
+                        <div class="spec">
+                            <h3>290 km/h</h3>
+                            <span>Top Speed</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Action Buttons -->
+
+                    <div class="featured-buttons">
+
+                        <a href="inventory.html" class="hero-btn">
+                            View Details
+                        </a>
+
+                        <a href="contact.html#contact-form" class="btn">
+                            Book Test Drive
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
 
     <!-- ================= FOOTER ================= -->
+
     <footer>
+
         <div class="footer-container">
 
+
+            <!-- About -->
+
             <div class="footer-section">
+
                 <h3>Best Deal</h3>
-                <p>Your trusted place to find luxury and sports cars at the best price.</p>
+
+                <p>
+                    Your trusted place to find luxury and
+                    sports cars at the best price.
+                </p>
+
             </div>
 
+
+            <!-- Quick Links -->
+
             <div class="footer-section">
+
                 <h3>Quick Links</h3>
+
                 <ul>
+
                     <li><a href="index.html">Home</a></li>
+
+                    <li><a href="cars.html">Cars</a></li>
+
                     <li><a href="inventory.html">Inventory</a></li>
+
                     <li><a href="About_us.html">About Us</a></li>
+
+                    <li><a href="services.html">Services</a></li>
+
                     <li><a href="contact.html">Contact</a></li>
+
                 </ul>
+
             </div>
 
+
+            <!-- Contact Information -->
+
             <div class="footer-section">
+
                 <h3>Contact Info</h3>
-                <p>Email: goelk849@gmail.com</p>
-                <p>Phone: +91 8901943415</p>
+
+                <p>
+                    Email:
+                    <a href="mailto:goelk849@gmail.com">
+                        goelk849@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+                    <a href="tel:+918901943415">
+                        +91 8901943415
+                    </a>
+                </p>
+
                 <p>Location: Yamunanagar, Haryana</p>
+
             </div>
 
         </div>
+
+
+        <!-- Copyright -->
 
         <div class="footer-bottom">
-            © 2026 Best Deal. All Rights Reserved.
+
+            <p>
+                &copy; 2026 Best Deal. All Rights Reserved.
+            </p>
+
         </div>
+
     </footer>
 
 </body>

@@ -1,98 +1,490 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact Best Deal for car enquiries, test drive requests and automotive assistance.">
+
+    <meta name="theme-color" content="#111111">
+
     <title>Contact Us - Best Deal</title>
+
+
+    <!-- Page Stylesheet -->
+
     <link rel="stylesheet" href="css/contact.css">
+
+
+    <!-- Shared Responsive Stylesheet -->
+
     <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- Shared JavaScript -->
+
     <script src="js/script.js" defer></script>
+
 </head>
+
 
 <body>
 
-    <!-- Navbar -->
-    <nav>
+
+    <!-- =================================================
+         NAVBAR - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
+    <nav class="navbar" aria-label="Main navigation">
+
+
+        <!-- Logo -->
+
         <div class="logo">
-            <img src="images/logo.png" alt="Best Deal Logo">
-            <h2>Best Deal</h2>
+
+            <a href="index.html" aria-label="Best Deal Home">
+
+                <img src="images/logo.png" alt="Best Deal Logo">
+
+            </a>
+
+            <span>Best Deal</span>
+
         </div>
 
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="inventory.html">Inventory</a>
-            <a href="cars.html">Cars</a>
-            <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="cars.html">Cars</a>
+            </li>
+
+            <li>
+                <a href="inventory.html">Inventory</a>
+            </li>
+
+            <li>
+                <a href="About_us.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="services.html">Services</a>
+            </li>
+
+            <li>
+                <a href="contact.html" class="active" aria-current="page">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+
+        <!-- Navbar Button -->
+
+        <div class="nav-btn">
+
+            <a href="#contact-form" class="btn">
+                Book Test Drive
+            </a>
+
         </div>
+
     </nav>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <h1>Contact Us</h1>
-        <p>We would love to hear from you. Get in touch with us today.</p>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="contact-container" id="contact-form">
 
-        <!-- Contact Form -->
-        <div class="contact-form">
-            <h2>Send Message</h2>
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
 
-            <form id="contact-form-fields">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <input type="text" placeholder="Subject">
-                <textarea rows="5" placeholder="Your Message" required></textarea>
-                <p id="form-status" aria-live="polite"></p>
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
+    <main>
 
-        <!-- Contact Info -->
-        <div class="contact-info">
-            <h2>Contact Information</h2>
-            <p><strong>Email:</strong> goelk849@gmail.com</p>
-            <p><strong>Phone:</strong> +91 9876543210</p>
-            <p><strong>Location:</strong> Yamunanagar, Haryana</p>
-            <p><strong>Working Hours:</strong> Mon - Sat (10AM - 7PM)</p>
-        </div>
 
-    </section>
+        <!-- ================= PAGE HEADER ================= -->
 
-    <!-- Footer -->
+        <section class="page-header">
+
+            <h1>Contact Us</h1>
+
+            <p>
+                We'd love to hear from you.
+                Get in touch with us today.
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="contact-container" id="contact-form">
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form">
+
+
+                <h2>Send Us a Message</h2>
+
+                <p class="form-description">
+                    Have a question or interested in a car?
+                    Fill out the form below.
+                </p>
+
+
+                <form id="contact-form-fields">
+
+
+                    <!-- Name -->
+
+                    <div class="form-group">
+
+                        <label for="customer-name">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            maxlength="60"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Your Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            maxlength="120"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- Subject -->
+
+                    <div class="form-group">
+
+                        <label for="message-subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="message-subject"
+                            name="subject"
+                            placeholder="What is your enquiry about?"
+                            maxlength="100"
+                        >
+
+                    </div>
+
+
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="customer-message">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="customer-message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            minlength="10"
+                            maxlength="1000"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <!-- Form Feedback -->
+
+                    <p
+                        id="form-status"
+                        class="form-status"
+                        aria-live="polite"
+                    ></p>
+
+
+
+                    <!-- Submit Button -->
+
+                    <button type="submit" class="submit-btn">
+
+                        Send Message
+
+                    </button>
+
+
+                </form>
+
+
+                <p class="form-note">
+                    This demonstration form currently performs
+                    browser-side validation. Actual message delivery
+                    will require a backend or email service.
+                </p>
+
+
+            </div>
+
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info">
+
+
+                <h2>Contact Information</h2>
+
+
+                <p class="contact-intro">
+                    Reach out to us for car enquiries,
+                    test-drive requests and assistance.
+                </p>
+
+
+
+                <!-- Email -->
+
+                <div class="contact-detail">
+
+                    <h3>Email Address</h3>
+
+                    <p>
+
+                        <a href="mailto:goelk849@gmail.com">
+                            goelk849@gmail.com
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- Phone -->
+
+                <div class="contact-detail">
+
+                    <h3>Phone Number</h3>
+
+                    <p>
+
+                        <a href="tel:+918901943415">
+                            +91 8901943415
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- Location -->
+
+                <div class="contact-detail">
+
+                    <h3>Location</h3>
+
+                    <p>
+                        Yamunanagar, Haryana, India
+                    </p>
+
+                </div>
+
+
+
+                <!-- Working Hours -->
+
+                <div class="contact-detail">
+
+                    <h3>Working Hours</h3>
+
+                    <p>
+                        Monday - Saturday
+                    </p>
+
+                    <p>
+                        10:00 AM - 7:00 PM
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ================= ADDITIONAL CTA ================= -->
+
+        <section class="contact-cta">
+
+
+            <h2>Looking for Your Dream Car?</h2>
+
+
+            <p>
+                Explore our collection of premium vehicles
+                and find the car that suits you.
+            </p>
+
+
+            <a href="inventory.html" class="btn">
+                Explore Inventory
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================================
+         FOOTER - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
     <footer>
+
+
         <div class="footer-container">
 
+
+            <!-- About -->
+
             <div class="footer-section">
+
                 <h3>Best Deal</h3>
-                <p>Your trusted place to find luxury and sports cars at the best price.</p>
+
+                <p>
+                    Your trusted place to find luxury and
+                    sports cars at the best price.
+                </p>
+
             </div>
 
+
+
+            <!-- Quick Links -->
+
             <div class="footer-section">
+
                 <h3>Quick Links</h3>
+
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="inventory.html">Inventory</a></li>
-                    <li><a href="About_us.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="inventory.html">Inventory</a>
+                    </li>
+
+                    <li>
+                        <a href="About_us.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
                 </ul>
+
             </div>
 
+
+
+            <!-- Contact Information -->
+
             <div class="footer-section">
+
                 <h3>Contact Info</h3>
-                <p>Email: goelk849@gmail.com</p>
-                <p>Phone: +91 8901943415</p>
-                <p>Location: Yamunanagar</p>
+
+                <p>
+                    Email:
+
+                    <a href="mailto:goelk849@gmail.com">
+                        goelk849@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+
+                    <a href="tel:+918901943415">
+                        +91 8901943415
+                    </a>
+                </p>
+
+                <p>
+                    Location: Yamunanagar, Haryana
+                </p>
+
             </div>
+
 
         </div>
+
+
+
+        <!-- Copyright -->
 
         <div class="footer-bottom">
-            © 2026 Best Deal. All Rights Reserved.
+
+            <p>
+                &copy; 2026 Best Deal. All Rights Reserved.
+            </p>
+
         </div>
+
+
     </footer>
+
+
 </body>
 
 </html>

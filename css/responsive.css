@@ -1,109 +1,619 @@
-/* Shared responsive improvements */
-html { scroll-behavior: smooth; }
-body { overflow-x: hidden; }
-img { max-width: 100%; }
-button, input, select, textarea { font: inherit; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-    outline: 2px solid #ff3b3b;
-    outline-offset: 3px;
+
+/* =====================================================
+   BEST DEAL - RESPONSIVE STYLESHEET
+   Shared across all website pages
+===================================================== */
+
+
+/* ================= GLOBAL RESPONSIVENESS ================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #ff3333;
+    outline-offset: 4px;
+}
+
+
+/* ================= MOBILE NAVIGATION ================= */
+
+/* Hamburger Button */
+
 .nav-toggle {
     display: none;
     align-items: center;
     justify-content: center;
+
     width: 44px;
-    height: 40px;
+    height: 42px;
+
     border: 1px solid #555;
     border-radius: 6px;
+
     background: #1a1a1a;
-    color: #fff;
+    color: white;
+
+    font-size: 25px;
     cursor: pointer;
-    font-size: 24px;
+
+    transition: background 0.3s ease;
 }
-.nav-links a[aria-current="page"] { color: #ff3434; }
+
+.nav-toggle:hover {
+    background: #333;
+}
+
+
+/* Current Page Indicator */
+
+.nav-links a[aria-current="page"] {
+    color: #ff3333;
+}
+
+
+/* ================= INVENTORY COMPONENTS ================= */
+
 .no-results {
     grid-column: 1 / -1;
+
     padding: 35px 20px;
-    color: #ccc;
+
+    color: #cccccc;
     text-align: center;
+
     background: #1a1a1a;
     border-radius: 8px;
 }
+
 .results-count {
     padding: 0 20px;
-    color: #bbb;
+    margin-bottom: 10px;
+
+    color: #bbbbbb;
     text-align: center;
 }
+
+
+/* ================= BACK TO TOP BUTTON ================= */
+
 .back-to-top {
     position: fixed;
+
     right: 22px;
     bottom: 22px;
+
     z-index: 900;
-    width: 44px;
-    height: 44px;
-    border: 0;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
     border-radius: 50%;
-    background: #e21b1b;
+
+    background: #e60000;
     color: white;
-    font-size: 22px;
+
+    font-size: 23px;
+
     cursor: pointer;
+
     opacity: 0;
     visibility: hidden;
-    transform: translateY(8px);
-    transition: .2s ease;
+
+    transform: translateY(10px);
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease;
 }
-.back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+
+.back-to-top:hover {
+    background: darkred;
+    transform: translateY(-3px);
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 992px) {
+
+    .navbar,
+    body > nav {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    .showcase,
+    .featured-car,
+    .why-choose,
+    .brands-section,
+    .categories-section {
+        padding: 55px 35px;
+    }
+
+    .cars-grid {
+        padding: 35px;
+    }
+
+    .contact-container {
+        padding: 35px;
+    }
+
+    .services-container {
+        padding: 35px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVENESS
+===================================================== */
 
 @media (max-width: 768px) {
-    nav.navbar, body > nav {
+
+    /* ---------- NAVBAR ---------- */
+
+    nav.navbar,
+    body > nav {
+
         position: sticky;
         top: 0;
+
         z-index: 1000;
+
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
+
         justify-content: space-between;
+        align-items: center;
+
         gap: 12px;
+
         padding: 12px 18px;
     }
-    .logo { gap: 8px; }
-    .logo img { width: 42px; height: 42px; object-fit: contain; }
-    .nav-toggle { display: inline-flex; margin-left: auto; }
+
+
+    /* Logo */
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+
+    /* Hamburger */
+
+    .nav-toggle {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
+
+    /* Navigation Menu */
+
     .nav-links {
+
         display: none;
+
         order: 3;
+
         flex: 0 0 100%;
         width: 100%;
+
         flex-direction: column;
         align-items: stretch;
+
         gap: 0;
+
         margin: 0;
         padding: 8px 0;
-        background: #111;
+
+        background: #111111;
+
+        border-top: 1px solid #292929;
     }
-    .nav-links.is-open { display: flex; }
+
+
+    /* Show Menu When JavaScript Adds Class */
+
+    .nav-links.is-open {
+        display: flex;
+    }
+
+
+    /* Menu Links */
+
     .nav-links a {
+
         display: block;
+
+        width: 100%;
+
+        padding: 13px 10px;
+
         margin: 0;
-        padding: 12px 8px;
+
+        text-align: center;
+
+        font-size: 15px;
+    }
+
+
+    .nav-links a::after {
+        bottom: 5px;
+    }
+
+
+    /* Homepage Navbar Button */
+
+    .nav-btn {
+        order: 4;
+
+        width: 100%;
+
         text-align: center;
     }
-    .nav-btn { order: 4; width: 100%; text-align: center; }
-    .nav-btn .btn { display: inline-block; }
-    .page-header { min-height: 300px; height: auto; padding: 65px 20px; }
-    .hero { min-height: 65vh; height: auto; padding: 60px 20px; }
-    .hero-content h1 { font-size: clamp(2rem, 8vw, 3rem); }
-    .showcase, .featured-car, .why-choose, .brands-section,
-    .categories-section, .about-container, .why-us, .services-container {
+
+    .nav-btn .btn {
+        display: inline-block;
+    }
+
+
+    /* ---------- PAGE HEADERS ---------- */
+
+    .page-header {
+
+        min-height: 300px;
+        height: auto;
+
+        padding: 65px 20px;
+    }
+
+    .header-content h1 {
+        font-size: 32px;
+    }
+
+
+    /* ---------- HERO ---------- */
+
+    .hero {
+
+        min-height: 65vh;
+        height: auto;
+
+        padding: 60px 20px;
+
+        justify-content: center;
+        text-align: center;
+
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(32px, 8vw, 45px);
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    /* ---------- GENERAL SECTIONS ---------- */
+
+    .showcase,
+    .featured-car,
+    .why-choose,
+    .brands-section,
+    .categories-section,
+    .about-container,
+    .why-us,
+    .services-container {
+
         padding: 42px 20px;
     }
-    .contact-container { padding: 30px 20px; gap: 24px; }
-    .cars-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); padding: 25px 20px; }
-    footer { padding: 35px 20px; }
-    .footer-section { width: 100%; min-width: 100%; }
-    .car-specs { flex-wrap: wrap; justify-content: center; }
+
+
+    /* ---------- GRIDS ---------- */
+
+    .cars,
+    .features-container,
+    .brand-cards,
+    .category-cards,
+    .features {
+
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(230px, 1fr)
+        );
+
+        gap: 22px;
+    }
+
+
+    /* ---------- FEATURED CAR ---------- */
+
+    .featured-container {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 35px;
+
+        text-align: center;
+    }
+
+    .featured-image {
+        width: 100%;
+    }
+
+    .featured-content {
+        width: 100%;
+    }
+
+    .featured-content h1 {
+        font-size: 32px;
+    }
+
+    .car-specs {
+
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 25px;
+    }
+
+    .featured-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+
+    /* ---------- INVENTORY ---------- */
+
+    .filter-section {
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 20px;
+    }
+
+    .filter-section input,
+    .filter-section select,
+    .filter-section button {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .cars-grid {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(230px, 1fr)
+        );
+
+        padding: 25px 20px;
+
+        gap: 22px;
+    }
+
+
+    /* ---------- CONTACT ---------- */
+
+    .contact-container {
+
+        flex-direction: column;
+
+        padding: 30px 20px;
+
+        gap: 24px;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+
+
+    /* ---------- FOOTER ---------- */
+
+    footer {
+        padding: 35px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .footer-section {
+        width: 100%;
+        min-width: 100%;
+    }
+
 }
+
+
+/* =====================================================
+   SMALL MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 480px) {
+
+    /* Logo */
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 60vh;
+        padding: 45px 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+
+    /* Headings */
+
+    .showcase h2,
+    .section-title {
+        font-size: 26px;
+    }
+
+    .featured-content h1 {
+        font-size: 27px;
+    }
+
+
+    /* Cards */
+
+    .car {
+        padding: 16px;
+    }
+
+    .car img {
+        height: 170px;
+    }
+
+
+    /* Specifications */
+
+    .spec h3 {
+        font-size: 20px;
+    }
+
+
+    /* Featured Buttons */
+
+    .featured-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .featured-buttons a {
+        text-align: center;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 30px 18px;
+    }
+
+}
+
+
+/* =====================================================
+   LANDSCAPE MOBILE
+===================================================== */
+
+@media (max-width: 768px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 100vh;
+    }
+
+    .page-header {
+        min-height: 250px;
+    }
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
 @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
 }

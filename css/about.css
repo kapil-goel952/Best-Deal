@@ -1,154 +1,297 @@
-/* Reset */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family: Arial, Helvetica, sans-serif;
+
+/* =====================================================
+   BEST DEAL — ABOUT US PAGE
+   Shared styles loaded from style.css
+===================================================== */
+
+@import url("./style.css");
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.page-header {
+    position: relative;
+    min-height: 40vh;
+    padding: 90px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.82)),
+        url("../images/BG.png") center / cover no-repeat;
 }
 
-body{
-    background:#0e0d0d;
-    color:white;
+.page-header h1 {
+    margin-bottom: 16px;
+    color: #ffffff;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.2;
 }
 
-/* Navbar */
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 80px;
-    background:#111;
+.page-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #dddddd;
+    font-size: 1.05rem;
+    line-height: 1.7;
 }
 
-.nav-links a{
-    margin-left:25px;
-    text-decoration:none;
-    color:white;
-    transition:0.3s;
+
+/* =====================================================
+   ABOUT CONTENT
+===================================================== */
+
+.about-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 75px 30px;
 }
 
-.nav-links a:hover{
-    color:red;
+.about-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 45px;
+    align-items: start;
 }
 
-/* Header */
-.page-header{
-    text-align:center;
-    padding:60px 20px;
+.about-text h2 {
+    position: relative;
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-size: 1.55rem;
+    line-height: 1.3;
 }
 
-.page-header h1{
-    font-size:40px;
-    margin-bottom:10px;
+.about-text h2:not(:first-child) {
+    margin-top: 12px;
 }
 
-/* About Section */
-.about-container{
-    padding:50px 80px;
+.about-text p {
+    margin: 0 0 18px;
+    color: #bbbbbb;
+    font-size: 1rem;
+    line-height: 1.85;
 }
 
-.about-text h2{
-    margin-top:30px;
-    margin-bottom:10px;
+
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
+
+.why-us {
+    padding: 75px 7%;
+    background: #111111;
+    text-align: center;
 }
 
-.about-text p{
-    color:#ccc;
-    line-height:1.6;
+.why-us > h2 {
+    margin-bottom: 18px;
+    color: #ffffff;
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    font-weight: 800;
 }
 
-/* Why Us */
-.why-us{
-    padding:50px 80px;
-    text-align:center;
+.why-us > h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 15px auto 0;
+    border-radius: 5px;
+    background: #e60000;
 }
 
-.features{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:30px;
-    margin-top:30px;
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 42px;
 }
 
-.feature-box{
-    background:#1a1a1a;
-    padding:30px;
-    border-radius:10px;
-    transition:0.3s;
+.feature-box {
+    min-height: 190px;
+    padding: 32px 25px;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    background: #1a1a1a;
+    text-align: left;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-.feature-box:hover{
-    transform:translateY(-10px);
-    box-shadow:0 0 20px red;
+.feature-box h3 {
+    margin-bottom: 14px;
+    color: #ffffff;
+    font-size: 1.25rem;
+    line-height: 1.4;
 }
 
-/* Footer */
-footer{
-    background:#111;
-    padding:40px 80px;
-    margin-top:40px;
+.feature-box p {
+    color: #bbbbbb;
+    font-size: 0.96rem;
+    line-height: 1.7;
 }
 
-.footer-container{
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
+.feature-box:hover {
+    transform: translateY(-7px);
+    border-color: #e60000;
+    box-shadow: 0 12px 30px rgba(230, 0, 0, 0.13);
 }
 
-.footer-section{
-    width:30%;
-}
 
-.footer-section h3{
-    margin-bottom:15px;
-}
+/* =====================================================
+   TABLET RESPONSIVENESS
+===================================================== */
 
-.footer-section ul{
-    list-style:none;
-}
+@media (max-width: 992px) {
 
-.footer-section ul li{
-    margin-bottom:8px;
-}
-
-.footer-section ul li a{
-    text-decoration:none;
-    color:white;
-}
-
-.footer-bottom{
-    text-align:center;
-    margin-top:25px;
-    border-top:1px solid gray;
-    padding-top:15px;
-}
-
-/* Responsive */
-@media(max-width:768px){
-    nav{
-        flex-direction:column;
-        gap:15px;
+    .about-container {
+        padding: 65px 5%;
     }
 
-    .about-container,
-    .why-us,
-    footer{
-        padding:30px 20px;
+    .about-text {
+        gap: 15px 30px;
     }
 
-    .footer-section{
-        width:100%;
-        margin-bottom:20px;
+    .why-us {
+        padding: 65px 5%;
+    }
+
+    .features {
+        gap: 18px;
+    }
+
+    .feature-box {
+        padding: 27px 20px;
     }
 }
-.logo{
-    display:flex;
-    align-items:center;
-    gap:10px;
+
+
+/* =====================================================
+   MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .page-header {
+        min-height: 35vh;
+        padding: 75px 20px;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .page-header p {
+        font-size: 0.96rem;
+    }
+
+    .about-container {
+        padding: 55px 22px;
+    }
+
+    .about-text {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .about-text h2 {
+        margin-top: 18px;
+        font-size: 1.4rem;
+    }
+
+    .about-text h2:first-child {
+        margin-top: 0;
+    }
+
+    .about-text h2:not(:first-child) {
+        margin-top: 22px;
+    }
+
+    .about-text p {
+        font-size: 0.96rem;
+    }
+
+    .why-us {
+        padding: 55px 22px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature-box {
+        min-height: 175px;
+    }
 }
 
-.logo img{
-    width:40px;
-    height:40px;
-    object-fit:contain;
+
+/* =====================================================
+   SMALL MOBILE DEVICES
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .page-header {
+        min-height: 32vh;
+        padding: 65px 18px;
+    }
+
+    .page-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .page-header p {
+        font-size: 0.9rem;
+    }
+
+    .about-container {
+        padding: 45px 20px;
+    }
+
+    .about-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .about-text p {
+        font-size: 0.93rem;
+        line-height: 1.75;
+    }
+
+    .why-us {
+        padding: 48px 18px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .feature-box {
+        min-height: auto;
+        padding: 25px 22px;
+    }
+}
+
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .feature-box {
+        transition: none;
+    }
+
+    .feature-box:hover {
+        transform: none;
+    }
 }

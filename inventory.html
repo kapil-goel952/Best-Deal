@@ -1,84 +1,478 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Browse the available luxury cars at Best Deal.">
-    <title>Inventory - Best Deal</title>
+
+    <meta name="description"
+        content="Explore the Best Deal car inventory. Search and filter luxury cars from BMW, Audi and Mercedes-Benz.">
+
+    <meta name="theme-color" content="#111111">
+
+    <title>Car Inventory - Best Deal</title>
+
+    <!-- Inventory Stylesheet -->
     <link rel="stylesheet" href="css/inventory.css">
+
+    <!-- Shared Responsive Stylesheet -->
     <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Shared JavaScript -->
     <script src="js/script.js" defer></script>
+
 </head>
+
+
 <body>
-    <nav>
+
+
+    <!-- =================================================
+         NAVBAR - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
+    <nav class="navbar" aria-label="Main navigation">
+
+
+        <!-- Logo -->
+
         <div class="logo">
-            <a href="index.html"><img src="images/logo.png" alt="Best Deal Logo"></a>
-            <h2>Best Deal</h2>
+
+            <a href="index.html" aria-label="Best Deal Home">
+
+                <img src="images/logo.png" alt="Best Deal Logo">
+
+            </a>
+
+            <span>Best Deal</span>
+
         </div>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="cars.html">Cars</a>
-            <a href="inventory.html" class="active">Inventory</a>
-            <a href="About_us.html">About Us</a>
-            <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
+
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="cars.html">Cars</a>
+            </li>
+
+            <li>
+                <a href="inventory.html" class="active" aria-current="page">
+                    Inventory
+                </a>
+            </li>
+
+            <li>
+                <a href="About_us.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="services.html">Services</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <!-- Navbar Button -->
+
+        <div class="nav-btn">
+
+            <a href="contact.html#contact-form" class="btn">
+                Book Test Drive
+            </a>
+
         </div>
+
     </nav>
 
-    <section class="inventory-header">
-        <h1>Available Cars</h1>
-        <p>Browse our featured cars and find the right match for you.</p>
-    </section>
 
-    <section class="filter-section" aria-label="Filter cars">
-        <input id="car-search" type="search" placeholder="Search by brand or model" aria-label="Search by brand or model">
-        <select id="brand-filter" aria-label="Filter by brand">
-            <option value="all">All Brands</option>
-            <option value="bmw">BMW</option>
-            <option value="audi">Audi</option>
-            <option value="mercedes">Mercedes</option>
-        </select>
-        <select id="price-filter" aria-label="Filter by price">
-            <option value="all">Any Price</option>
-            <option value="under-50000">Under $50,000</option>
-            <option value="under-100000">Up to $100,000</option>
-            <option value="over-100000">Above $100,000</option>
-        </select>
-        <button id="clear-filters" type="button">Clear Filters</button>
-    </section>
-    <p id="results-count" class="results-count" aria-live="polite"></p>
 
-    <section class="cars-grid" aria-label="Available cars">
-        <article class="car-card" data-name="bmw m4" data-brand="bmw" data-price="75000">
-            <img src="images/car1.png" alt="BMW M4">
-            <h3>BMW M4</h3><p class="price">$75,000</p>
-            <p>2023 | Automatic | Petrol</p>
-            <a href="contact.html?car=BMW%20M4" class="details-btn">Enquire Now</a>
-        </article>
-        <article class="car-card" data-name="audi r8" data-brand="audi" data-price="120000">
-            <img src="images/car2.png" alt="Audi R8">
-            <h3>Audi R8</h3><p class="price">$120,000</p>
-            <p>2022 | Automatic | Petrol</p>
-            <a href="contact.html?car=Audi%20R8" class="details-btn">Enquire Now</a>
-        </article>
-        <article class="car-card" data-name="mercedes amg" data-brand="mercedes" data-price="95000">
-            <img src="images/car3.png" alt="Mercedes AMG">
-            <h3>Mercedes AMG</h3><p class="price">$95,000</p>
-            <p>2023 | Automatic | Petrol</p>
-            <a href="contact.html?car=Mercedes%20AMG" class="details-btn">Enquire Now</a>
-        </article>
-    </section>
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
+
+    <main>
+
+
+        <!-- ================= INVENTORY HEADER ================= -->
+
+        <section class="inventory-header">
+
+            <h1>Available Cars</h1>
+
+            <p>
+                Explore our collection of premium vehicles.
+                Find the perfect car that matches your style
+                and driving needs.
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= SEARCH AND FILTER ================= -->
+
+        <section class="filter-section" aria-label="Search and filter cars">
+
+
+            <!-- Search Input -->
+
+            <div class="filter-control">
+
+                <label for="car-search">
+                    Search Cars
+                </label>
+
+                <input
+                    type="search"
+                    id="car-search"
+                    name="search"
+                    placeholder="Search by brand or model..."
+                    autocomplete="off"
+                    aria-label="Search cars by brand or model"
+                >
+
+            </div>
+
+
+
+            <!-- Brand Filter -->
+
+            <div class="filter-control">
+
+                <label for="brand-filter">
+                    Select Brand
+                </label>
+
+                <select id="brand-filter" name="brand">
+
+                    <option value="all">
+                        All Brands
+                    </option>
+
+                    <option value="bmw">
+                        BMW
+                    </option>
+
+                    <option value="audi">
+                        Audi
+                    </option>
+
+                    <option value="mercedes">
+                        Mercedes-Benz
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- Price Filter -->
+
+            <div class="filter-control">
+
+                <label for="price-filter">
+                    Price Range
+                </label>
+
+                <select id="price-filter" name="price">
+
+                    <option value="all">
+                        Any Price
+                    </option>
+
+                    <option value="under-50000">
+                        Under $50,000
+                    </option>
+
+                    <option value="under-100000">
+                        Up to $100,000
+                    </option>
+
+                    <option value="over-100000">
+                        Above $100,000
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- Clear Filters -->
+
+            <button
+                type="button"
+                id="clear-filters"
+                class="filter-btn"
+            >
+
+                Clear Filters
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- ================= SEARCH RESULTS COUNT ================= -->
+
+        <p
+            id="results-count"
+            class="results-count"
+            aria-live="polite"
+        >
+
+            Showing 3 of 3 cars
+
+        </p>
+
+
+
+        <!-- ================= AVAILABLE CARS ================= -->
+
+        <section
+            class="cars-grid"
+            aria-label="Available cars"
+        >
+
+
+            <!-- BMW M4 -->
+
+            <article
+                class="car-card"
+                data-name="bmw m4"
+                data-brand="bmw"
+                data-price="75000"
+            >
+
+                <img
+                    src="images/car1.png"
+                    alt="BMW M4"
+                    loading="lazy"
+                >
+
+                <h3>BMW M4</h3>
+
+                <p class="price">
+                    $75,000
+                </p>
+
+                <p class="car-details">
+                    2023 | Automatic | Petrol
+                </p>
+
+                <a
+                    href="contact.html?car=BMW%20M4#contact-form"
+                    class="details-btn"
+                >
+
+                    Enquire Now
+
+                </a>
+
+            </article>
+
+
+
+            <!-- AUDI R8 -->
+
+            <article
+                class="car-card"
+                data-name="audi r8"
+                data-brand="audi"
+                data-price="120000"
+            >
+
+                <img
+                    src="images/car2.png"
+                    alt="Audi R8"
+                    loading="lazy"
+                >
+
+                <h3>Audi R8</h3>
+
+                <p class="price">
+                    $120,000
+                </p>
+
+                <p class="car-details">
+                    2022 | Automatic | Petrol
+                </p>
+
+                <a
+                    href="contact.html?car=Audi%20R8#contact-form"
+                    class="details-btn"
+                >
+
+                    Enquire Now
+
+                </a>
+
+            </article>
+
+
+
+            <!-- MERCEDES AMG -->
+
+            <article
+                class="car-card"
+                data-name="mercedes amg"
+                data-brand="mercedes"
+                data-price="95000"
+            >
+
+                <img
+                    src="images/car3.png"
+                    alt="Mercedes AMG"
+                    loading="lazy"
+                >
+
+                <h3>Mercedes AMG</h3>
+
+                <p class="price">
+                    $95,000
+                </p>
+
+                <p class="car-details">
+                    2023 | Automatic | Petrol
+                </p>
+
+                <a
+                    href="contact.html?car=Mercedes%20AMG#contact-form"
+                    class="details-btn"
+                >
+
+                    Enquire Now
+
+                </a>
+
+            </article>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================================
+         FOOTER - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
 
     <footer>
+
+
         <div class="footer-container">
-            <div class="footer-section"><h3>Best Deal</h3><p>Your trusted place to find luxury and sports cars at the best price.</p></div>
-            <div class="footer-section"><h3>Quick Links</h3><ul>
-                <li><a href="index.html">Home</a></li><li><a href="cars.html">Cars</a></li>
-                <li><a href="About_us.html">About Us</a></li><li><a href="contact.html">Contact</a></li>
-            </ul></div>
-            <div class="footer-section"><h3>Contact Info</h3><p>Email: goelk849@gmail.com</p><p>Phone: +91 8901943415</p><p>Location: Yamunanagar, Haryana</p></div>
+
+
+            <!-- About -->
+
+            <div class="footer-section">
+
+                <h3>Best Deal</h3>
+
+                <p>
+                    Your trusted place to find luxury and
+                    sports cars at the best price.
+                </p>
+
+            </div>
+
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-section">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="inventory.html">Inventory</a>
+                    </li>
+
+                    <li>
+                        <a href="About_us.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Contact Information -->
+
+            <div class="footer-section">
+
+                <h3>Contact Info</h3>
+
+                <p>
+                    Email:
+
+                    <a href="mailto:goelk849@gmail.com">
+                        goelk849@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+
+                    <a href="tel:+918901943415">
+                        +91 8901943415
+                    </a>
+                </p>
+
+                <p>
+                    Location: Yamunanagar, Haryana
+                </p>
+
+            </div>
+
+
         </div>
-        <div class="footer-bottom">© 2026 Best Deal. All Rights Reserved.</div>
+
+
+
+        <!-- Copyright -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Best Deal. All Rights Reserved.
+            </p>
+
+        </div>
+
+
     </footer>
+
+
 </body>
+
 </html>

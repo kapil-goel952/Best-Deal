@@ -1,173 +1,520 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cars - Best Deal</title>
+
+    <meta name="description"
+        content="Explore premium BMW, Audi and Mercedes-Benz cars at Best Deal. Discover luxury, technology and performance.">
+
+    <meta name="theme-color" content="#111111">
+
+    <title>Our Cars - Best Deal</title>
+
+
+    <!-- Page Stylesheet -->
+
     <link rel="stylesheet" href="css/cars.css">
+
+
+    <!-- Shared Responsive Stylesheet -->
+
     <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- Shared JavaScript -->
+
     <script src="js/script.js" defer></script>
+
 </head>
+
 
 <body>
 
-    <!-- Navbar -->
-    <nav>
+
+    <!-- =================================================
+         NAVBAR - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
+    <nav class="navbar" aria-label="Main navigation">
+
+
+        <!-- Logo -->
+
         <div class="logo">
-            <img src="images/logo.png" alt="Best Deal Logo">
-            <h2>Best Deal</h2>
+
+            <a href="index.html" aria-label="Best Deal Home">
+
+                <img src="images/logo.png" alt="Best Deal Logo">
+
+            </a>
+
+            <span>Best Deal</span>
+
         </div>
 
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="inventory.html">Inventory</a>
-            <a href="cars.html" class="active">Cars</a>
-            <a href="About_us.html">About Us</a>
-            <a href="contact.html">Contact</a>
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="cars.html" class="active" aria-current="page">
+                    Cars
+                </a>
+            </li>
+
+            <li>
+                <a href="inventory.html">Inventory</a>
+            </li>
+
+            <li>
+                <a href="About_us.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="services.html">Services</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <!-- Navbar Button -->
+
+        <div class="nav-btn">
+
+            <a href="contact.html#contact-form" class="btn">
+                Book Test Drive
+            </a>
+
         </div>
+
     </nav>
 
-    <!-- Hero Header -->
-    <section class="page-header fade-in">
-        <div class="header-content">
-            <h1>Explore Our Premium Car Collection</h1>
-            <p>Luxury, Performance & Comfort – All in One Place.</p>
-            <a href="inventory.html" class="header-btn">View Available Cars</a>
-        </div>
-    </section>
 
 
-    <!-- Why Choose Our Cars -->
-    <section class="why-choose">
-        <h2 class="section-title">Why Choose Our Cars?</h2>
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
 
-        <div class="features-container">
+    <main>
 
-            <div class="feature-box slide-up">
-                <h3>Verified Quality</h3>
-                <p>All vehicles are inspected and verified by professionals.</p>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="page-header">
+
+            <div class="header-content">
+
+                <h1>Explore Our Premium Car Collection</h1>
+
+                <p>
+                    Luxury, Performance & Comfort –
+                    All in One Place.
+                </p>
+
+                <a href="inventory.html" class="header-btn">
+                    View Available Cars
+                </a>
+
             </div>
 
-            <div class="feature-box slide-up">
-                <h3>Best Pricing</h3>
-                <p>Competitive market pricing with zero hidden charges.</p>
+        </section>
+
+
+
+        <!-- ================= WHY CHOOSE OUR CARS ================= -->
+
+        <section class="why-choose">
+
+            <h2 class="section-title">
+                Why Choose Our Cars?
+            </h2>
+
+
+            <div class="features-container">
+
+
+                <!-- Feature 1 -->
+
+                <article class="feature-box">
+
+                    <h3>Verified Quality</h3>
+
+                    <p>
+                        All vehicles are inspected and verified
+                        with a focus on quality and performance.
+                    </p>
+
+                </article>
+
+
+
+                <!-- Feature 2 -->
+
+                <article class="feature-box">
+
+                    <h3>Best Pricing</h3>
+
+                    <p>
+                        Explore competitive pricing and make
+                        informed decisions without surprises.
+                    </p>
+
+                </article>
+
+
+
+                <!-- Feature 3 -->
+
+                <article class="feature-box">
+
+                    <h3>Easy Financing</h3>
+
+                    <p>
+                        Explore flexible financing options
+                        to make your car-buying journey easier.
+                    </p>
+
+                </article>
+
+
             </div>
 
-            <div class="feature-box slide-up">
-                <h3>Easy Financing</h3>
-                <p>Flexible EMI options available for your convenience.</p>
+        </section>
+
+
+
+        <!-- ================= TOP BRANDS ================= -->
+
+        <section class="brands-section" id="top-brands">
+
+
+            <h2 class="section-title">
+                Explore Top Brands
+            </h2>
+
+
+            <div class="brand-cards">
+
+
+                <!-- BMW -->
+
+                <article class="brand-card">
+
+                    <div class="card-image">
+
+                        <img
+                            src="images/car1.png"
+                            alt="BMW M4"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <h3>BMW</h3>
+
+                    <p>
+                        Luxury & Performance
+                    </p>
+
+                    <a href="inventory.html" class="btn">
+                        Explore Cars
+                    </a>
+
+                </article>
+
+
+
+                <!-- AUDI -->
+
+                <article class="brand-card">
+
+                    <div class="card-image">
+
+                        <img
+                            src="images/car2.png"
+                            alt="Audi R8"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <h3>Audi</h3>
+
+                    <p>
+                        Technology & Style
+                    </p>
+
+                    <a href="inventory.html" class="btn">
+                        Explore Cars
+                    </a>
+
+                </article>
+
+
+
+                <!-- MERCEDES -->
+
+                <article class="brand-card">
+
+                    <div class="card-image">
+
+                        <img
+                            src="images/car3.png"
+                            alt="Mercedes AMG"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <h3>Mercedes-Benz</h3>
+
+                    <p>
+                        Premium Comfort
+                    </p>
+
+                    <a href="inventory.html" class="btn">
+                        Explore Cars
+                    </a>
+
+                </article>
+
+
             </div>
 
-        </div>
-    </section>
+        </section>
 
 
-    <!-- Brands Section -->
-    <section class="brands-section">
-        <h2 class="section-title">Top Brands</h2>
 
-        <div class="brand-cards">
+        <!-- ================= COLLECTION HIGHLIGHTS ================= -->
 
-            <div class="brand-card zoom">
-                <div class="card-image">
-                    <img src="images/car1.png" alt="BMW">
-                </div>
-                <h3>BMW</h3>
-                <p>Luxury & Performance</p>
+        <section class="categories-section">
+
+
+            <h2 class="section-title">
+                Find Your Driving Style
+            </h2>
+
+
+            <div class="category-cards">
+
+
+                <!-- Performance -->
+
+                <article class="category-card">
+
+                    <img
+                        src="images/car1.png"
+                        alt="Performance-focused BMW M4"
+                        loading="lazy"
+                    >
+
+                    <div class="overlay">
+
+                        <h3>Performance</h3>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Technology -->
+
+                <article class="category-card">
+
+                    <img
+                        src="images/car2.png"
+                        alt="Technology and design focused Audi R8"
+                        loading="lazy"
+                    >
+
+                    <div class="overlay">
+
+                        <h3>Technology</h3>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Comfort -->
+
+                <article class="category-card">
+
+                    <img
+                        src="images/car3.png"
+                        alt="Premium Mercedes-Benz vehicle"
+                        loading="lazy"
+                    >
+
+                    <div class="overlay">
+
+                        <h3>Luxury & Comfort</h3>
+
+                    </div>
+
+                </article>
+
+
             </div>
 
-            <div class="brand-card zoom">
-                <div class="card-image">
-                    <img src="images/car2.png" alt="Audi">
-                </div>
-                <h3>Audi</h3>
-                <p>Technology & Style</p>
+
+        </section>
+
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="cta-section">
+
+
+            <h2>
+                Looking for Your Dream Car?
+            </h2>
+
+
+            <p>
+                Explore our available vehicles or contact us
+                to arrange your test drive.
+            </p>
+
+
+            <div class="cta-buttons">
+
+                <a href="inventory.html" class="cta-btn">
+                    Explore Inventory
+                </a>
+
+                <a href="contact.html#contact-form" class="cta-btn">
+                    Book Test Drive
+                </a>
+
             </div>
 
-            <div class="brand-card zoom">
-                <div class="card-image">
-                    <img src="images/car3.png" alt="Mercedes-Benz">
-                </div>
-                <h3>Mercedes-Benz</h3>
-                <p>Premium Comfort</p>
-            </div>
 
-        </div>
-    </section>
+        </section>
 
 
-    <!-- Categories Section -->
-    <section class="categories-section">
-        <h2 class="section-title">Car Categories</h2>
-
-        <div class="category-cards">
-
-            <div class="category-card hover-effect">
-                <img src="images/car1.png" alt="SUV">
-                <div class="overlay">
-                    <h3>SUV</h3>
-                </div>
-            </div>
-
-            <div class="category-card hover-effect">
-                <img src="images/car2.png" alt="Sedan">
-                <div class="overlay">
-                    <h3>Sedan</h3>
-                </div>
-            </div>
-
-            <div class="category-card hover-effect">
-                <img src="images/car3.png" alt="Sports Car">
-                <div class="overlay">
-                    <h3>Sports</h3>
-                </div>
-            </div>
-
-        </div>
-    </section>
+    </main>
 
 
-    <!-- Call To Action -->
-    <section class="cta-section">
-        <h2>Looking for Your Dream Car?</h2>
-        <p>Contact us today and book a test drive.</p>
-        <a href="contact.html" class="cta-btn">Book Test Drive</a>
-    </section>
 
+    <!-- =================================================
+         FOOTER - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
 
-    <!-- Footer -->
     <footer>
+
+
         <div class="footer-container">
 
+
+            <!-- About -->
+
             <div class="footer-section">
+
                 <h3>Best Deal</h3>
-                <p>Your trusted place to find luxury and sports cars at the best price.</p>
+
+                <p>
+                    Your trusted place to find luxury and
+                    sports cars at the best price.
+                </p>
+
             </div>
 
+
+
+            <!-- Quick Links -->
+
             <div class="footer-section">
+
                 <h3>Quick Links</h3>
+
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="inventory.html">Inventory</a></li>
-                    <li><a href="About_us.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="inventory.html">Inventory</a>
+                    </li>
+
+                    <li>
+                        <a href="About_us.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
                 </ul>
+
             </div>
 
+
+
+            <!-- Contact Information -->
+
             <div class="footer-section">
+
                 <h3>Contact Info</h3>
-                <p>Email: goelk849@gmail.com</p>
-                <p>Phone: +91 8901943415</p>
-                <p>Location: Yamunanagar</p>
+
+                <p>
+                    Email:
+
+                    <a href="mailto:goelk849@gmail.com">
+                        goelk849@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+
+                    <a href="tel:+918901943415">
+                        +91 8901943415
+                    </a>
+                </p>
+
+                <p>
+                    Location: Yamunanagar, Haryana
+                </p>
+
             </div>
+
 
         </div>
+
+
+
+        <!-- Copyright -->
 
         <div class="footer-bottom">
-            © 2026 Best Deal. All Rights Reserved.
+
+            <p>
+                &copy; 2026 Best Deal. All Rights Reserved.
+            </p>
+
         </div>
+
+
     </footer>
+
 
 </body>
 

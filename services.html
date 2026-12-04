@@ -1,107 +1,390 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <title>Services - Best Deal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore Best Deal automotive services, including car financing, insurance assistance, car exchange, test drives and servicing.">
+
+    <meta name="theme-color" content="#111111">
+
+    <title>Our Services - Best Deal</title>
+
+
+    <!-- Page Stylesheet -->
+
     <link rel="stylesheet" href="css/services.css">
+
+
+    <!-- Shared Responsive Stylesheet -->
+
     <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- Shared JavaScript -->
+
     <script src="js/script.js" defer></script>
+
 </head>
+
 
 <body>
 
-    <!-- Navbar -->
-    <nav>
+
+    <!-- =================================================
+         NAVBAR - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
+    <nav class="navbar" aria-label="Main navigation">
+
+
+        <!-- Logo -->
+
         <div class="logo">
-            <img src="images/logo.png" alt="Best Deal Logo">
-            <h2>Best Deal</h2>
+
+            <a href="index.html" aria-label="Best Deal Home">
+
+                <img src="images/logo.png" alt="Best Deal Logo">
+
+            </a>
+
+            <span>Best Deal</span>
+
         </div>
 
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="inventory.html">Inventory</a>
-            <a href="cars.html">Cars</a>
-            <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
+
+        <!-- Navigation Links -->
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="cars.html">Cars</a>
+            </li>
+
+            <li>
+                <a href="inventory.html">Inventory</a>
+            </li>
+
+            <li>
+                <a href="About_us.html">About Us</a>
+            </li>
+
+            <li>
+                <a href="services.html" class="active" aria-current="page">
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <!-- Navbar Button -->
+
+        <div class="nav-btn">
+
+            <a href="contact.html#contact-form" class="btn">
+                Book Test Drive
+            </a>
+
         </div>
+
     </nav>
 
-    <!-- Page Header -->
-    <section class="page-header">
-        <h1>Our Services</h1>
-        <p>We provide complete automotive solutions for our customers.</p>
-    </section>
 
-    <!-- Services Section -->
-    <section class="services-container">
 
-        <div class="service-card">
-            <h3>Car Financing</h3>
-            <p>Easy EMI options and quick loan approvals with trusted finance partners.</p>
-        </div>
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================== -->
 
-        <div class="service-card">
-            <h3>Insurance Assistance</h3>
-            <p>Get the best insurance plans for your vehicle with hassle-free processing.</p>
-        </div>
+    <main>
 
-        <div class="service-card">
-            <h3>Car Exchange</h3>
-            <p>Exchange your old car for a new one at the best market value.</p>
-        </div>
 
-        <div class="service-card">
-            <h3>Test Drive Booking</h3>
-            <p>Book a test drive online and experience your dream car before buying.</p>
-        </div>
+        <!-- ================= PAGE HEADER ================= -->
 
-        <div class="service-card">
-            <h3>Car Servicing</h3>
-            <p>Professional maintenance and servicing by certified technicians.</p>
-        </div>
+        <section class="page-header">
 
-        <div class="service-card">
-            <h3>Roadside Assistance</h3>
-            <p>24/7 roadside support for complete peace of mind.</p>
-        </div>
+            <h1>Our Services</h1>
 
-    </section>
+            <p>
+                We provide complete automotive solutions
+                for your convenience and peace of mind.
+            </p>
+
+        </section>
 
 
 
-    <!-- Footer -->
+        <!-- ================= SERVICES SECTION ================= -->
+
+        <section class="services-container" id="our-services">
+
+
+            <!-- SERVICE 1: CAR FINANCING -->
+
+            <article class="service-card">
+
+                <h3>Car Financing</h3>
+
+                <p>
+                    Explore easy EMI options and financing
+                    assistance through our trusted finance
+                    partners to make your car purchase easier.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Know More
+                </a>
+
+            </article>
+
+
+
+            <!-- SERVICE 2: INSURANCE -->
+
+            <article class="service-card">
+
+                <h3>Insurance Assistance</h3>
+
+                <p>
+                    Get assistance in exploring suitable
+                    insurance plans for your vehicle with
+                    hassle-free guidance and support.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Know More
+                </a>
+
+            </article>
+
+
+
+            <!-- SERVICE 3: CAR EXCHANGE -->
+
+            <article class="service-card">
+
+                <h3>Car Exchange</h3>
+
+                <p>
+                    Looking to upgrade your vehicle?
+                    Explore car exchange options and get
+                    assistance with evaluating your old car.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Know More
+                </a>
+
+            </article>
+
+
+
+            <!-- SERVICE 4: TEST DRIVE -->
+
+            <article class="service-card">
+
+                <h3>Test Drive Booking</h3>
+
+                <p>
+                    Experience your favourite car before
+                    making a purchase. Contact us to
+                    arrange a test drive.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Book Test Drive
+                </a>
+
+            </article>
+
+
+
+            <!-- SERVICE 5: CAR SERVICING -->
+
+            <article class="service-card">
+
+                <h3>Car Servicing</h3>
+
+                <p>
+                    Get assistance with vehicle maintenance
+                    and servicing to help keep your car
+                    in good condition.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Know More
+                </a>
+
+            </article>
+
+
+
+            <!-- SERVICE 6: ROADSIDE ASSISTANCE -->
+
+            <article class="service-card">
+
+                <h3>Roadside Assistance</h3>
+
+                <p>
+                    Need assistance while travelling?
+                    Contact us to enquire about available
+                    roadside support options.
+                </p>
+
+                <a href="contact.html#contact-form" class="service-link">
+                    Get Assistance
+                </a>
+
+            </article>
+
+
+        </section>
+
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="services-cta">
+
+
+            <h2>
+                Need Help With Your Car?
+            </h2>
+
+
+            <p>
+                Have questions about our services?
+                Get in touch with us and we'll be happy
+                to assist you.
+            </p>
+
+
+            <a href="contact.html#contact-form" class="btn">
+                Contact Us
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================================
+         FOOTER - SAME STRUCTURE ON EVERY PAGE
+    ================================================== -->
+
     <footer>
+
+
         <div class="footer-container">
 
+
+            <!-- About -->
+
             <div class="footer-section">
+
                 <h3>Best Deal</h3>
-                <p>Your trusted place to find luxury and sports cars at the best price.</p>
+
+                <p>
+                    Your trusted place to find luxury and
+                    sports cars at the best price.
+                </p>
+
             </div>
 
+
+
+            <!-- Quick Links -->
+
             <div class="footer-section">
+
                 <h3>Quick Links</h3>
+
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="inventory.html">Inventory</a></li>
-                    <li><a href="About_us.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="inventory.html">Inventory</a>
+                    </li>
+
+                    <li>
+                        <a href="About_us.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
                 </ul>
+
             </div>
 
+
+
+            <!-- Contact Information -->
+
             <div class="footer-section">
+
                 <h3>Contact Info</h3>
-                <p>Email: goelk849@gmail.com</p>
-                <p>Phone: +91 8901943415</p>
-                <p>Location: Yamunanagar</p>
+
+                <p>
+                    Email:
+
+                    <a href="mailto:goelk849@gmail.com">
+                        goelk849@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+
+                    <a href="tel:+918901943415">
+                        +91 8901943415
+                    </a>
+                </p>
+
+                <p>
+                    Location: Yamunanagar, Haryana
+                </p>
+
             </div>
+
 
         </div>
+
+
+
+        <!-- Copyright -->
 
         <div class="footer-bottom">
-            © 2026 Best Deal. All Rights Reserved.
+
+            <p>
+                &copy; 2026 Best Deal. All Rights Reserved.
+            </p>
+
         </div>
+
+
     </footer>
+
 
 </body>
 
